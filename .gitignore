@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Agent runtime data (optional - may want to track for specific agents)
+agent-data/session.json
+agent-data/memories/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
